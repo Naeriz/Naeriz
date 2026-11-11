@@ -9,10 +9,11 @@
 
   <br/>
   <img src="https://skillicons.dev/icons?i=c" alt="C" width="40" height="40" />
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="40" height="40" />
   <img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="40" height="40" />
   <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40" />
   <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="40" height="40" />
 </div>
 
 <br/>
