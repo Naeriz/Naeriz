@@ -4,10 +4,11 @@
   <p>
     I like knowing exactly what my code is doing and why it's not<br/>
     Currently preparing for my first opportunity in <b>software engineering</b><br/>
-    (internship or <i>alternance</i> welcome)
+    (internships are welcome)
   </p>
 
   <br/>
+  <img src="https://skillicons.dev/icons?i=ts,nestjs" height="40" alt="TypeScript, NestJS" />
   <img src="https://skillicons.dev/icons?i=c" alt="C" width="40" height="40" />
   <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="40" height="40" />
   <img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="40" height="40" />
@@ -26,8 +27,8 @@
   <p>
     🏫 &nbsp;Student at <b>42 Wolfsburg</b><br/>
     🌱 &nbsp;Currently finishing my core curriculum<br/>
-    🔍 &nbsp;Soon available for internships & <i>alternance</i> contracts<br/>
-    🎯 &nbsp;Drawn to <b>embedded systems</b>, <b>security</b>, and <b>cloud/DevOps</b>, eager to find where I fit best<br/>
+    🔍 &nbsp;Soon available for internship contracts<br/>
+    🎯 &nbsp; Focused on <b>backend development</b>, also drawn to embedded systems, security and cloud/DevOps<br/>
     📍 &nbsp;Based in <b>Germany</b>
   </p>
 </div>
@@ -39,7 +40,7 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=Naeriz&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&hide_rank=true" alt="GitHub Stats" width="400" />
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=Naeriz&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&hide_rank=true&hide=stars" alt="GitHub Stats" width="400" />
   &nbsp;
   <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs?username=Naeriz&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&langs_count=8" alt="Top Languages" width="300" />
 </div>
