@@ -41,7 +41,7 @@
 <div align="center">
   <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=Naeriz&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&hide_rank=true" alt="GitHub Stats" width="400" />
   &nbsp;
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs?username=Naeriz&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&langs_count=6" alt="Top Languages" width="300" />
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs?username=Naeriz&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=8b949e&text_color=c9d1d9&icon_color=8b949e&langs_count=8" alt="Top Languages" width="300" />
 </div>
 
 <br/>
