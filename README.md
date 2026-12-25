@@ -54,7 +54,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://linkedin.com/in/sophia-ionow-4353ab339/" target="_blank">
+  <a href="https://linkedin.com/in/sophia-ionow/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="50" height="50" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
